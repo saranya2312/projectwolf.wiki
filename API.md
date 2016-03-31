@@ -138,3 +138,13 @@
 
      
    
+**7.Results**
+
+**URL**:http://ashwyn.pythonanywhere.com/welcome/wolf/get_quiz?user_email=ta@gatech.edu&qid=1
+
+   
+**Sample Response**: {"className": "CS-7641", "dependsOnLocation": true, "name": "Quiz 1", "success": true, "isStudent": false, "bName": "", "questions": [{"text": "Are you in the class?", "totalAnswered": 4, "correctOption": "A", "options": [{"code": "A", "text": "Yes", "oid": 1, "numResponses": 4}, {"code": "B", "text": "No", "oid": 2, "numResponses": 0}], "s_no": "1"}, {"text": "Will it rain today?", "totalAnswered": 4, "correctOption": "B", "options": [{"code": "A", "text": "Yes", "oid": 1, "numResponses": 0}, {"code": "B", "text": "No", "oid": 2, "numResponses": 4}, {"code": "C", "text": "Maybe", "oid": 3, "numResponses": 0}], "s_no": "2"}], "inProgress": false, "isDone": true}
+
+
+    
+    
