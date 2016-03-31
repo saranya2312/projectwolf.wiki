@@ -115,5 +115,13 @@
 
 
     
+**5.Logout**
+***
+
+    
+**URL**: http://l.facebook.com/l.php?u=http%3A%2F%2Fashwyn.pythonanywhere.com%2Fwelcome%2Fwolf%2Flogout%3Fuser_email%3Dtest%40gatech.edu&h=ZAQGEilee
+**Sample Response**: {"msg": "Logout successful!", "success": true}
+
+    
 
 
