@@ -100,7 +100,7 @@
 **Sample Response**: {"msg": "Please login to continue!", "quizzes": [], "success": false}
 
 
-** 4. Get a Quiz **
+**4. Get a Quiz**
 ***
 
    
