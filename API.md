@@ -125,4 +125,16 @@
 
     
 
+**6.Submit a response**
+***
 
+   
+    
+**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/submit?user_email=test@gatech.edu&qid=1&response={"1":"A", "2":"B"}
+
+  
+   
+**Sample Response**: {"success": true}
+
+     
+   
