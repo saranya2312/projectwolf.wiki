@@ -50,30 +50,31 @@
 **2. Get List of Classes**
 ***
 
-* **Adding a New Class**:
+* **Adding a New Class (with the right code(cid))**:
 
-**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gatech.edu&cid=1&title=CS-7641&term=Spring2016&userRole=Student
+**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gatech.edu&cid=1
   
-**Sample Response**: {"msg": "Request Submitted for approval!", "success": true}
+**Sample Response**: {"term": "Spring2016", "success": true, "title": "CS-7641", "useRole": "Student", "cid": "1", "msg": "You have access to the class!"}
   
 
 
-* **Trying to Add an Existing Class**:  
+* **Adding a New Class (with the wrong code(cid))**:  
   
-**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gatech.edu&cid=1&title=CS-7641&term=Spring2016&userRole=Student
+**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gatech.edu&cid=10
   
-**Sample Response**: {"msg": "Class already exists!", "success": true}
+**Sample Response**: {"msg": "You don't have access to this class!", "success": false}
   
 
   
 * **Adding a Class without Authentication**:
   
-**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gmail.com&cid=1&title=CS-7641&term=Spring2016&userRole=Student
+**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gmail.com&cid=1
   
 **Sample Response**: {"msg": "Please login to continue!", "success": false}
   
   
-
+  
+    
 
 * **Getting a list of classes**:
 
