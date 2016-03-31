@@ -85,9 +85,20 @@
   
 
   
+    
+ 
+
+**3. Get List of Quizzes**
+***
   
+**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/get_quizzes?user_email=test@gatech.edu&cid=1
+**Sample Response**: {"isStudent": true, "className": "CS-7641", "quizzes": [{"qid": 1, "inProgress": true, "name": "Quiz 1", "isDone": false}, {"qid": 2, "inProgress": true, "name": "Quiz 2", "isDone": false}], "success": true}
+
+**List of quizzes (with incorrect authentication)**:
+
+**URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/get_quizzes?user_email=test@gmail.com&cid=1
+**Sample Response**: {"msg": "Please login to continue!", "quizzes": [], "success": false}
 
 
-
-3. Get List of Quizzes
-4. Get a Quiz 
+**4. Get a Quiz **
+***
