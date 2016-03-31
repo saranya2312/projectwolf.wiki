@@ -44,34 +44,40 @@
 **2. Get List of Classes**
 ***
 
-**Adding a New Class**:
+* **Adding a New Class**:
 
 **URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gatech.edu&cid=1&title=CS-7641&term=Spring2016&userRole=Student
   
 **Sample Response**: {"msg": "Request Submitted for approval!", "success": true}
+  
 
 
-**Trying to Add an Existing Class**:  
+* **Trying to Add an Existing Class**:  
   
 **URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gatech.edu&cid=1&title=CS-7641&term=Spring2016&userRole=Student
   
 **Sample Response**: {"msg": "Class already exists!", "success": true}
+  
 
   
-**Adding a Class without Authentication**:
+* **Adding a Class without Authentication**:
   
 **URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/add_class?user_email=test@gmail.com&cid=1&title=CS-7641&term=Spring2016&userRole=Student
   
 **Sample Response**: {"msg": "Please login to continue!", "success": false}
   
+  
 
 
-**Getting a list of classes**:
+* **Getting a list of classes**:
 
 **URL**: http://ashwyn.pythonanywhere.com/welcome/wolf/get_classes_?user_email=test@gatech.edu
   
 **Sample Response**: {"classes": [{"isStudent": true, "name": "CS-7641", "id": "1"}, {"isStudent": true, "name": "CS-6674", "id": "3"}, {"isStudent": true, "name": "CS-7650", "id": "4"}], "success": true}
+  
+  
 
+  
   
 
 
