@@ -37,6 +37,27 @@
 
 **Sample Response**: {"msg": "Incorrect OTP provided", "success": false}
 
+
+    
+         
+* **Start Quiz** *:
+    
+**URL**: https://ashwyn.pythonanywhere.com/welcome/wolf/start_quiz?qid=1
+
+
+**Sample Response** : {"msg": "Quiz started!", "success": true}
+    
+
+* **End Quiz** *:
+
+   
+**URL**: https://ashwyn.pythonanywhere.com/welcome/wolf/end_quiz?qid=1
+
+**Sample Response** : {"msg": "Quiz ended!", "success": true}
+
+
+
+
     
 
 * **Login using Bluetooth (Only to be accessed via the Instructor Chrome App)** * :
@@ -46,8 +67,7 @@
 **Sample Response** : {"msg": "Login successful", "success": true}
 
     
- 
-
+    
   
 ----
   
