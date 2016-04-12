@@ -64,8 +64,7 @@
 
 **URL** : https://ashwyn.pythonanywhere.com/welcome/wolf/btLogin?btId=7A:3B:5C:4D:2N:9N
 
-**Sample Response** : {"msg": "Login successful", "success": true}
-
+**Sample Response** : {"msg": "Login successful", "email": "dmistry7@gatech.edu", "success": true}
     
     
   
