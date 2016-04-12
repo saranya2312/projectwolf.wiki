@@ -8,27 +8,33 @@
 * **Updated login API (11th April 2016)** *:
 
 **URL**: https://ashwyn.pythonanywhere.com/welcome/wolf/isLoggedIn?user_email=dmistry7@gatech.edu
+
 **Sample Response** : {"msg": "User is logged into the system.", "success": true}
    
 **URL**: https://ashwyn.pythonanywhere.com/welcome/wolf/isLoggedIn?user_email=dmistry7@gatech.edu
+
 **Sample Response** : {"msg": "User is not logged in. Please turn on your bluetooth and wait for your name to show up on the screen!", "success": false}
     
 **URL**: https://ashwyn.pythonanywhere.com/welcome/wolf/isLoggedIn?user_email=dmistry7@gatech.edu
+
 **Sample Response** : {"msg": "User not registered on the system!", "success": false}
 
     
 * **First time registration** *:
     
 **URL**: https://ashwyn.pythonanywhere.com/welcome/wolf/verify_user?user_email=dmistry7@gatech.edu&btId=7A:3B:5C:4D:2N:9N
+
 **Sample Response**: {"msg": "Check your email to complete registration.", "success": true}
 
     
 * **OTP Verification** *:
    
 **URL**: https://ashwyn.pythonanywhere.com/welcome/wolf/verify_user_otp?user_email=dmistry7@gatech.edu&otp=9336
+
 **Sample Response**: {"msg": "OTP Verified!", "success": true}
    
 **URL**: https://ashwyn.pythonanywhere.com/welcome/wolf/verify_user_otp?user_email=dmistry7@gatech.edu&otp=9337
+
 **Sample Response**: {"msg": "Incorrect OTP provided", "success": false}
 
   
